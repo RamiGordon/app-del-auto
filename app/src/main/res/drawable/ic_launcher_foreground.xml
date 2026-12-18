@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Velocímetro simple: arco y aguja sobre el fondo oscuro. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:strokeColor="@color/icono_amarillo"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:pathData="M30,70 A24,24 0 1 1 78,70" />
+    <path
+        android:strokeColor="@color/icono_amarillo"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:pathData="M54,62 L66,46" />
+    <path
+        android:fillColor="@color/icono_amarillo"
+        android:pathData="M54,62m-5,0a5,5 0 1 1 10,0a5,5 0 1 1 -10,0" />
+</vector>

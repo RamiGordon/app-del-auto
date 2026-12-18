@@ -1,0 +1,20 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Firma de la versión de producción: nunca se sube
+keystore.properties
+*.jks
+*.keystore
+
+# Configuración de Firebase (etapa 2): contiene identificadores del proyecto
+google-services.json
+
+# APK generadas para instalar
+dist/
